@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='utf-8'?>
+<strings>
+  <string id="AppName">Phosphore</string>
+  <string id="BetaName">Phosphore Beeta</string>
+  <string id="Palette">Värvid</string>
+  <string id="Sage">Salvei</string>
+  <string id="Amber">Merevaik</string>
+  <string id="Azure">Taevasinine</string>
+  <string id="ShowDate">Kuva kuupäev</string>
+</strings>

@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='utf-8'?>
+<strings>
+  <string id="AppName">Phosphore</string>
+  <string id="BetaName">Phosphore Beta</string>
+  <string id="Palette">Farby</string>
+  <string id="Sage">Šalvia</string>
+  <string id="Amber">Jantár</string>
+  <string id="Azure">Azúrová</string>
+  <string id="ShowDate">Zobraziť dátum</string>
+</strings>

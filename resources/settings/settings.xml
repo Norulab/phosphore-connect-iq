@@ -1,0 +1,10 @@
+<settings>
+  <setting propertyKey="@Properties.palette" title="@Strings.Palette">
+    <settingConfig type="list">
+      <listEntry value="0">@Strings.Sage</listEntry>
+      <listEntry value="1">@Strings.Amber</listEntry>
+      <listEntry value="2">@Strings.Azure</listEntry>
+    </settingConfig>
+  </setting>
+  <setting propertyKey="@Properties.showDate" title="@Strings.ShowDate"><settingConfig type="boolean"/></setting>
+</settings>

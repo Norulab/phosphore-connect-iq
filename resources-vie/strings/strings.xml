@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='utf-8'?>
+<strings>
+  <string id="AppName">Phosphore</string>
+  <string id="BetaName">Phosphore Thử nghiệm</string>
+  <string id="Palette">Màu sắc</string>
+  <string id="Sage">Xanh xô thơm</string>
+  <string id="Amber">Hổ phách</string>
+  <string id="Azure">Xanh da trời</string>
+  <string id="ShowDate">Hiện ngày</string>
+</strings>

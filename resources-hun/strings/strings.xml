@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='utf-8'?>
+<strings>
+  <string id="AppName">Phosphore</string>
+  <string id="BetaName">Phosphore Béta</string>
+  <string id="Palette">Színek</string>
+  <string id="Sage">Zsálya</string>
+  <string id="Amber">Borostyán</string>
+  <string id="Azure">Azúrkék</string>
+  <string id="ShowDate">Dátum megjelenítése</string>
+</strings>

@@ -1,0 +1,4 @@
+<properties>
+  <property id="palette" type="number">0</property>
+  <property id="showDate" type="boolean">true</property>
+</properties>

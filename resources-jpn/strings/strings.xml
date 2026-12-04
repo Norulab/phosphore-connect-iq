@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='utf-8'?>
+<strings>
+  <string id="AppName">Phosphore</string>
+  <string id="BetaName">Phosphore ベータ版</string>
+  <string id="Palette">色</string>
+  <string id="Sage">セージ</string>
+  <string id="Amber">琥珀</string>
+  <string id="Azure">空色</string>
+  <string id="ShowDate">日付を表示</string>
+</strings>

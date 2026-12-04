@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='utf-8'?>
+<strings>
+  <string id="AppName">Phosphore</string>
+  <string id="BetaName">Phosphore Bèta</string>
+  <string id="Palette">Kleuren</string>
+  <string id="Sage">Salie</string>
+  <string id="Amber">Barnsteen</string>
+  <string id="Azure">Azuurblauw</string>
+  <string id="ShowDate">Datum tonen</string>
+</strings>

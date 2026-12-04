@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='utf-8'?>
+<strings>
+  <string id="AppName">Phosphore</string>
+  <string id="BetaName">Phosphore تجريبي</string>
+  <string id="Palette">الألوان</string>
+  <string id="Sage">أخضر مريمي</string>
+  <string id="Amber">كهرمان</string>
+  <string id="Azure">أزرق سماوي</string>
+  <string id="ShowDate">عرض التاريخ</string>
+</strings>

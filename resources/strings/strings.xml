@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='utf-8'?>
+<strings>
+  <string id="AppName">Phosphore</string>
+  <string id="BetaName">Phosphore Beta</string>
+  <string id="Palette">Colors</string>
+  <string id="Sage">Sage</string>
+  <string id="Amber">Amber</string>
+  <string id="Azure">Azure</string>
+  <string id="ShowDate">Show date</string>
+</strings>
