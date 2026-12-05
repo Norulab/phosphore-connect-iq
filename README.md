@@ -27,3 +27,7 @@ Replace `venux1` in both commands to build for another profile, for example `ven
 The 1.2.0 standalone export built successfully for all 265 Garmin part numbers and yielded a program and settings for each of the 149 profiles. The SDK reports a deprecation warning for the legacy settings API used on early devices. This release was verified by compilation and package inspection.
 
 The code and resources in this repository are available under the [MIT License](LICENSE). [Official Connect IQ listing](https://apps.garmin.com/apps/c723a861-e163-45ce-8c21-cf5db0dd4d82) · [Norulab’s Phosphore page](https://norulab.com/garmin-watch-faces/phosphore/)
+
+<a href="https://norulab.com/"><img src="https://norulab.com/assets/portfolio/norulab-studio.png" alt="Norulab" width="56" height="56"></a>
+
+[Browse the Norulab Garmin collection](https://norulab.com/garmin-watch-faces/)
