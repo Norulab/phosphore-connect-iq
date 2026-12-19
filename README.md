@@ -12,9 +12,13 @@ This standalone edition has its own app ID, launcher icon and ambient drawing he
 
 ## Install on your watch
 
-Install the free production edition from Connect IQ, or get the signed USB programs from Norulab. The USB guide covers 149 device profiles and 265 Garmin part numbers for version 1.3.0. [Connect IQ store](https://apps.garmin.com/apps/c723a861-e163-45ce-8c21-cf5db0dd4d82) · [USB download and guide](https://norulab.com/garmin-watch-faces/phosphore/#usb)
+Install the free production edition from Connect IQ, or get the signed USB programs from Norulab. The USB guide covers 149 device profiles and 265 Garmin part numbers for version 1.3.0. [Connect IQ store](https://apps.garmin.com/apps/c723a861-e163-45ce-8c21-cf5db0dd4d82)
 
-For USB installation, open `MODELES.txt` inside the ZIP and extract the single `PHOSPHOR.prg` listed for your watch. For the D2 Delta PX or vívoactive 3, match the part number in the watch’s `GARMIN/GarminDevice.xml` to the index. Copy that PRG into `GARMIN/Apps` on the watch, or select the extracted PRG in wfbInstaller. The installer expects a single PRG file. Keep the ZIP on your computer. We tested the installer’s file handling with 1.2.0 and compared all 151 programs in the 1.3.0 ZIP with the signed production package. Physical transfer remains untested.
+For USB installation, check the part number in `GARMIN/GarminDevice.xml` on your watch. Choose the matching reference in the [USB download and model selector](https://norulab.com/garmin-watch-faces/phosphore/#usb) or look it up in `MODELES.txt` inside the ZIP. Some watches, including the D2 Delta PX and vívoactive 3, have more than one program. Extract only the `PHOSPHOR.prg` at the path shown for your reference.
+
+Copy that file to `GARMIN/Apps` or select the extracted file in wfbInstaller. Keep the ZIP on your computer. When opening the entire archive, the installer can overwrite temporary files that share the same name.
+
+For version 1.3.0 we tested all 265 references with wfbInstaller on a temporary filesystem. Each copy matched the signed production package, covering 151 distinct programs. Physical USB and MTP transfers remain untested.
 
 ## Build and run
 
