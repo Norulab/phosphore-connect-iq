@@ -38,14 +38,19 @@ The code and resources in this repository are available under the [MIT License](
 
 ## Compare digital displays on Garmin
 
-Phosphore is free. If you use a Venu 4 or Venu X1, these two paid designs from Norulab show other ways to keep the time legible when the display dims.
+Phosphore is free. These two paid Norulab designs are separate from the MIT project. Both support Venu 4 (41 and 45 mm) and Venu X1. Select a preview to check other compatible watches and local prices in Connect IQ.
 
-| Design | What to look for in the previews | Models |
-| --- | --- | --- |
-| [Cathode](https://norulab.com/garmin-watch-faces/cathode/) | Mint filaments and coral dots keep the digits distinct in always-on mode. You can hide the seconds scale and battery gauge separately. | Venu 4 (45 mm), Venu X1 |
-| [Sillage](https://norulab.com/garmin-watch-faces/sillage/) | Compare the oversized ivory digits on round and rectangular screens. You can adjust the step gauge and three data fields. | Venu 4 (41 or 45 mm), Venu X1 |
+### [Cathode](https://norulab.com/garmin-watch-faces/cathode/)
 
-Check Connect IQ for local pricing and device compatibility. Both designs are separate from the MIT project in this repository.
+The seconds scale and battery gauge can be hidden independently. In the simulator, each pair shows the active display on the left and always-on mode on the right.
+
+<a href="https://norulab.com/garmin-watch-faces/cathode/"><img src="https://norulab.com/garmin-watch-faces/assets/cathode.webp" width="660" alt="Cathode on Venu 4 (45 mm) and Venu X1. The mint digits lose their glow in always-on mode."></a>
+
+### [Sillage](https://norulab.com/garmin-watch-faces/sillage/)
+
+Sillage has a step gauge and three adjustable data fields. Compare the solid digits in the top row with the outlines below them in always-on mode.
+
+<a href="https://norulab.com/garmin-watch-faces/sillage/"><img src="https://norulab.com/garmin-watch-faces/assets/sillage.webp" width="660" alt="Sillage simulator views on Venu 4 (41 and 45 mm) and Venu X1, with active displays above the always-on versions."></a>
 
 <a href="https://norulab.com/"><img src="https://norulab.com/assets/portfolio/norulab-studio.png" alt="Norulab" width="56" height="56"></a>
 
