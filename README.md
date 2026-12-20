@@ -38,7 +38,7 @@ The code and resources in this repository are available under the [MIT License](
 
 ## Compare digital displays on Garmin
 
-Phosphore is free. These two paid Norulab designs are separate from the MIT project. Both support Venu 4 (41 and 45 mm) and Venu X1. Select a preview to check other compatible watches and local prices in Connect IQ.
+Phosphore is free. These two paid Norulab designs are separate from the MIT project. Both support Venu 4 (41 and 45 mm) and Venu X1. [Find designs for your Garmin model](https://norulab.com/en/watch-faces/garmin-collection/#finder) or select a preview to check local prices in Connect IQ.
 
 ### [Cathode](https://norulab.com/garmin-watch-faces/cathode/)
 
