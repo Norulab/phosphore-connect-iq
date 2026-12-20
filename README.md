@@ -36,6 +36,17 @@ The 1.2.0 standalone export built successfully for all 265 Garmin part numbers a
 
 The code and resources in this repository are available under the [MIT License](LICENSE). [Official Connect IQ listing](https://apps.garmin.com/apps/c723a861-e163-45ce-8c21-cf5db0dd4d82) · [Norulab’s Phosphore page](https://norulab.com/garmin-watch-faces/phosphore/)
 
+## Compare digital displays on Garmin
+
+Phosphore is free. If you use a Venu 4 or Venu X1, these two paid designs from Norulab show other ways to keep the time legible when the display dims.
+
+| Design | What to look for in the previews | Models |
+| --- | --- | --- |
+| [Cathode](https://norulab.com/garmin-watch-faces/cathode/) | Mint filaments and coral dots keep the digits distinct in always-on mode. You can hide the seconds scale and battery gauge separately. | Venu 4 (45 mm), Venu X1 |
+| [Sillage](https://norulab.com/garmin-watch-faces/sillage/) | Compare the oversized ivory digits on round and rectangular screens. You can adjust the step gauge and three data fields. | Venu 4 (41 or 45 mm), Venu X1 |
+
+Check Connect IQ for local pricing and device compatibility. Both designs are separate from the MIT project in this repository.
+
 <a href="https://norulab.com/"><img src="https://norulab.com/assets/portfolio/norulab-studio.png" alt="Norulab" width="56" height="56"></a>
 
 [Browse the Norulab Garmin collection](https://norulab.com/garmin-watch-faces/)
