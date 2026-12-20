@@ -52,6 +52,8 @@ Sillage has a step gauge and three adjustable data fields. Compare the solid dig
 
 <a href="https://norulab.com/garmin-watch-faces/sillage/"><img src="https://norulab.com/garmin-watch-faces/assets/sillage.webp" width="660" alt="Sillage simulator views on Venu 4 (41 and 45 mm) and Venu X1, with active displays above the always-on versions."></a>
 
-<a href="https://norulab.com/"><img src="https://norulab.com/assets/portfolio/norulab-studio.png" alt="Norulab" width="56" height="56"></a>
+<a href="https://norulab.com/en/watch-faces/"><img src="https://norulab.com/assets/portfolio/norulab-studio.png" alt="Norulab" width="56" height="56"></a>
 
 [Browse the Norulab Garmin collection](https://norulab.com/garmin-watch-faces/)
+
+[Request a custom watch face from Norulab](https://norulab.com/en/watch-faces/#watch-face-licensing).
