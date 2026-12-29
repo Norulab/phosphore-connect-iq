@@ -16,11 +16,13 @@ To see how one project targets different screens, look up `venu445mm.sourcePath`
 
 ## Install on your watch
 
-Install the free production edition from Connect IQ, or get the signed USB programs from Norulab. The USB guide covers 149 device profiles and 265 Garmin part numbers for version 1.3.1. [Connect IQ store](https://apps.garmin.com/apps/c723a861-e163-45ce-8c21-cf5db0dd4d82)
+Install the free production edition from Connect IQ, or get the signed USB programs from Norulab. The USB guide for version 1.5.0 covers 265 Garmin part numbers and 151 distinct programs. [Connect IQ store](https://apps.garmin.com/apps/c723a861-e163-45ce-8c21-cf5db0dd4d82)
 
 For USB installation, check the part number in `GARMIN/GarminDevice.xml` on your watch. Choose the matching reference in the [USB download and model selector](https://norulab.com/garmin-watch-faces/phosphore/#usb) or look it up in `MODELES.txt` inside the ZIP. Some watches, including the D2 Delta PX and vívoactive 3, have more than one program. Extract only the `PHOSPHOR.prg` at the path shown for your reference.
 
 Copy that file to `GARMIN/Apps` or select the extracted file in wfbInstaller. Keep the ZIP on your computer. When opening the entire archive, the installer can overwrite temporary files that share the same name.
+
+For version 1.5.0, we checked the model selector in four languages and compared all 151 programs with the signed production package. [English](https://norulab.com/garmin-watch-faces/phosphore/#usb) · [Français](https://norulab.com/garmin-watch-faces/fr/phosphore/#usb) · [Español](https://norulab.com/garmin-watch-faces/es/phosphore/#usb) · [Català](https://norulab.com/ca/esferes/colleccio-garmin/phosphore/#usb)
 
 For version 1.3.1 we tested all 265 references with wfbInstaller on a temporary filesystem. Each copy matched the signed production package, covering 151 distinct programs. Physical USB and MTP transfers remain untested.
 
