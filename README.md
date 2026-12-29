@@ -20,6 +20,8 @@ Install the free production edition from Connect IQ, or get the signed USB progr
 
 For USB installation, check the part number in `GARMIN/GarminDevice.xml` on your watch. Choose the matching reference in the [USB download and model selector](https://norulab.com/garmin-watch-faces/phosphore/#usb) or look it up in `MODELES.txt` inside the ZIP. Some watches, including the D2 Delta PX and vívoactive 3, have more than one program. Extract only the `PHOSPHOR.prg` at the path shown for your reference.
 
+For a Forerunner 55, the three references listed in the ZIP use `fr55/PHOSPHOR.prg`. For a Forerunner 265, use `fr265/PHOSPHOR.prg`. The smaller 265S has its own file, `fr265s/PHOSPHOR.prg`. Check the part number before copying. Browse [free faces for the 55](https://norulab.com/en/watch-faces/garmin-collection/?model=fr55&free=1#finder) or [all compatible faces for the 265](https://norulab.com/en/watch-faces/garmin-collection/?model=fr265#finder).
+
 Copy that file to `GARMIN/Apps` or select the extracted file in wfbInstaller. Keep the ZIP on your computer. When opening the entire archive, the installer can overwrite temporary files that share the same name.
 
 For version 1.5.0, we checked the model selector in four languages and compared all 151 programs with the signed production package. [English](https://norulab.com/garmin-watch-faces/phosphore/#usb) · [Français](https://norulab.com/garmin-watch-faces/fr/phosphore/#usb) · [Español](https://norulab.com/garmin-watch-faces/es/phosphore/#usb) · [Català](https://norulab.com/ca/esferes/colleccio-garmin/phosphore/#usb)
