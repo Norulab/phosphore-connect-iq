@@ -1,5 +1,7 @@
 # Phosphore for Garmin Connect IQ
 
+[![As seen on Open Source Alternatives](https://www.opensourcealternatives.to/badge-osa.svg)](https://www.opensourcealternatives.to)
+
 Phosphore draws a Lissajous curve whose phase changes with the local time. Below it, a seven-segment clock sits above the battery level and optional date. Users can choose sage, amber or blue in the settings.
 
 <a href="https://norulab.com/garmin-watch-faces/phosphore/"><img src="https://norulab.com/garmin-watch-faces/assets/phosphore.webp" width="700" alt="Phosphore on Venu X1 and Venu 4 in the Garmin simulator"></a>
