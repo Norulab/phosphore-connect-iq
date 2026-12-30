@@ -60,14 +60,6 @@ The code and resources in this repository are available under the [MIT License](
 
 Check your watch before buying. Cathode, Sillage and Fréquence share the same 107 Garmin device references. Phosphore supports those and 158 more. For example, on a Forerunner 55, choose Phosphore. The three paid designs support the Forerunner 265 and 265S.
 
-For the three fēnix 6 profiles below, check `Model/PartNumber` in `GARMIN/GarminDevice.xml`. Phosphore supports all references in these profiles. The three paid faces support only the references shown.
-
-| Garmin profile | Supported by all three paid faces | Phosphore USB file |
-| --- | --- | --- |
-| fēnix 6 | `006-B3289-00` | `fenix6/PHOSPHOR.prg` |
-| fēnix 6 Pro | `006-B3290-00`, `006-B3515-00`, `006-B3767-00`, `006-B3771-00` | `fenix6pro/PHOSPHOR.prg` |
-| fēnix 6X Pro | `006-B3291-00`, `006-B3516-00` | `fenix6xpro/PHOSPHOR.prg` |
-
 For the five fēnix 6 profiles below, check `Model/PartNumber` in `GARMIN/GarminDevice.xml`. Phosphore supports all references in these profiles. The three paid faces support only the references shown.
 
 | Garmin profile | Supported by all three paid faces | Phosphore USB file |
