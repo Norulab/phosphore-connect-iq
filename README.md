@@ -60,11 +60,11 @@ Check your watch before buying. Cathode, Sillage and Fréquence share the same 1
 
 For the three fēnix 6 profiles below, check `Model/PartNumber` in `GARMIN/GarminDevice.xml`. Phosphore supports all references in these profiles. The three paid faces support only the references shown.
 
-| Garmin profile | Supported by all three paid faces |
-| --- | --- |
-| fēnix 6 | `006-B3289-00` |
-| fēnix 6 Pro | `006-B3290-00`, `006-B3515-00`, `006-B3767-00`, `006-B3771-00` |
-| fēnix 6X Pro | `006-B3291-00`, `006-B3516-00` |
+| Garmin profile | Supported by all three paid faces | Phosphore USB file |
+| --- | --- | --- |
+| fēnix 6 | `006-B3289-00` | `fenix6/PHOSPHOR.prg` |
+| fēnix 6 Pro | `006-B3290-00`, `006-B3515-00`, `006-B3767-00`, `006-B3771-00` | `fenix6pro/PHOSPHOR.prg` |
+| fēnix 6X Pro | `006-B3291-00`, `006-B3516-00` | `fenix6xpro/PHOSPHOR.prg` |
 
 Phosphore is free. These three paid Norulab designs are separate from the MIT project. All three support Venu 4 (41 and 45 mm) and Venu X1. [Find designs for your Garmin model](https://norulab.com/en/watch-faces/garmin-collection/#finder) or select a preview to check local prices in Connect IQ.
 
