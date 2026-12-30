@@ -56,6 +56,8 @@ The code and resources in this repository are available under the [MIT License](
 
 ## Compare digital displays on Garmin
 
+Check your watch before buying. Cathode, Sillage and Fréquence share the same 107 Garmin device references. Phosphore supports those and 158 more. For example, on a Forerunner 55, choose Phosphore. The three paid designs support the Forerunner 265 and 265S.
+
 Phosphore is free. These three paid Norulab designs are separate from the MIT project. All three support Venu 4 (41 and 45 mm) and Venu X1. [Find designs for your Garmin model](https://norulab.com/en/watch-faces/garmin-collection/#finder) or select a preview to check local prices in Connect IQ.
 
 ### [Cathode](https://norulab.com/garmin-watch-faces/cathode/)
