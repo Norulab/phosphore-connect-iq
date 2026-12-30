@@ -22,6 +22,8 @@ Install the free production edition from Connect IQ, or get the signed USB progr
 
 For USB installation, check the part number in `GARMIN/GarminDevice.xml` on your watch. Choose the matching reference in the [USB download and model selector](https://norulab.com/garmin-watch-faces/phosphore/#usb) or look it up in `MODELES.txt` inside the ZIP. Some watches, including the D2 Delta PX and vívoactive 3, have more than one program. Extract only the `PHOSPHOR.prg` at the path shown for your reference.
 
+For epix (Gen 2) or quatix 7 Sapphire, check the part number first. Both 006-B3943-00 and 006-B3944-00 use `epix2/PHOSPHOR.prg`. For an epix Pro, use the separate entry for your case size in `MODELES.txt`. [Browse free epix (Gen 2) faces](https://norulab.com/en/watch-faces/garmin-collection/?model=epix2&free=1#finder).
+
 For a Forerunner 165 (006-B4432-00), use `fr165/PHOSPHOR.prg`. For a Forerunner 165 Music (006-B4433-00), use `fr165m/PHOSPHOR.prg`. Browse free watch faces for the [165](https://norulab.com/en/watch-faces/garmin-collection/?model=fr165&free=1#finder) or [165 Music](https://norulab.com/en/watch-faces/garmin-collection/?model=fr165m&free=1#finder).
 
 For a Forerunner 55, the three references listed in the ZIP use `fr55/PHOSPHOR.prg`. For a Forerunner 265, use `fr265/PHOSPHOR.prg`. The smaller 265S has its own file, `fr265s/PHOSPHOR.prg`. Check the part number before copying. Browse [free faces for the 55](https://norulab.com/en/watch-faces/garmin-collection/?model=fr55&free=1#finder) or [all compatible faces for the 265](https://norulab.com/en/watch-faces/garmin-collection/?model=fr265#finder).
