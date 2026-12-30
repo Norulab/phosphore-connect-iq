@@ -18,6 +18,8 @@ To see how one project targets different screens, look up `venu445mm.sourcePath`
 
 ## Install on your watch
 
+**USB · Phosphore / Papier** · [Español](https://github.com/Norulab/.github/blob/main/profile/instalacion-usb-es.md) · [Français](https://github.com/Norulab/.github/blob/main/profile/instalacion-usb-fr.md) · [Català](https://github.com/Norulab/.github/blob/main/profile/instalacion-usb-ca.md)
+
 Install the free production edition from Connect IQ, or get the signed USB programs from Norulab. The USB guide for version 1.5.0 covers 265 Garmin part numbers and 151 distinct programs. [Connect IQ store](https://apps.garmin.com/apps/c723a861-e163-45ce-8c21-cf5db0dd4d82)
 
 For USB installation, check the part number in `GARMIN/GarminDevice.xml` on your watch. Choose the matching reference in the [USB download and model selector](https://norulab.com/garmin-watch-faces/phosphore/#usb) or look it up in `MODELES.txt` inside the ZIP. Some watches, including the D2 Delta PX and vívoactive 3, have more than one program. Extract only the `PHOSPHOR.prg` at the path shown for your reference.
