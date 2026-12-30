@@ -86,7 +86,11 @@ For a simpler display, turn **Seconds scale** off in Cathode’s settings. It is
 
 Price in France and Spain · €2.99 · [Français](https://norulab.com/garmin-watch-faces/fr/sillage/) · [Español](https://norulab.com/garmin-watch-faces/es/sillage/) · [Català](https://norulab.com/ca/esferes/colleccio-garmin/sillage/)
 
-Sillage has a step gauge and three adjustable data fields. Compare the solid digits in the top row with the outlines below them in always-on mode.
+Sillage has three adjustable data fields. Under **Progress indicator**, choose **Daily step goal**, **Distance goal**, **Battery level** or **Hide**. Compare the solid digits above with the outlines below in always-on mode.
+
+**FR** · Dans **Indicateur de progression**, choisissez **Objectif de pas**, **Objectif de distance**, **Niveau de batterie** ou **Masquer**.
+
+**ES** · En **Indicador de progreso**, elige **Objetivo de pasos**, **Objetivo de distancia**, **Nivel de batería** u **Ocultar**.
 
 <a href="https://norulab.com/garmin-watch-faces/sillage/"><img src="https://norulab.com/garmin-watch-faces/assets/sillage.webp" width="660" alt="Sillage simulator views on Venu 4 (41 and 45 mm) and Venu X1, with active displays above the always-on versions."></a>
 
@@ -94,7 +98,11 @@ Sillage has a step gauge and three adjustable data fields. Compare the solid dig
 
 Price in France and Spain · €2.99 · [Français](https://norulab.com/garmin-watch-faces/fr/frequence/) · [Español](https://norulab.com/garmin-watch-faces/es/frequence/) · [Català](https://norulab.com/ca/esferes/colleccio-garmin/frequence/)
 
-A dot-matrix clock sits above a graph of available pressure readings from the last 24 hours. The simulator shows Venu X1 on the left and Venu 4 (45 mm) on the right.
+The graph uses available readings from the watch’s barometer over the last 24 hours. If the current reading is missing, the hPa value at the top can come from the weather station. That value stays out of the graph. The simulator shows Venu X1 on the left and Venu 4 (45 mm) on the right.
+
+**FR** · Le graphique retrace les mesures disponibles du baromètre de la montre sur 24 h. Si la mesure actuelle manque, la valeur en hPa en haut peut provenir de la station météo. Elle reste hors du graphique.
+
+**ES** · El gráfico recoge las mediciones disponibles del barómetro del reloj durante las últimas 24 horas. Si falta la lectura actual, el valor en hPa de la parte superior puede proceder de la estación meteorológica. Ese dato queda fuera del gráfico.
 
 <a href="https://norulab.com/garmin-watch-faces/frequence/"><img src="https://norulab.com/garmin-watch-faces/assets/frequence.webp" width="660" alt="Fréquence on Venu X1 and Venu 4, with active displays above the always-on versions."></a>
 
