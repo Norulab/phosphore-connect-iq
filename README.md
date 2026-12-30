@@ -38,6 +38,8 @@ For version 1.3.1 we tested all 265 references with wfbInstaller on a temporary 
 
 ## Build and run
 
+For more Monkey C examples, browse [Awesome Garmin](https://github.com/bombsimon/awesome-garmin), which also lists [Phosphore](https://github.com/bombsimon/awesome-garmin/pull/120).
+
 Install Connect IQ SDK 9.3.0 and your target device profile with Garmin’s SDK Manager. Use your own 4096-bit RSA developer key in PKCS#8 DER format. With the SDK tools on your PATH, run the following from the repository root.
 
 ```sh
