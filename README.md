@@ -50,7 +50,7 @@ The code and resources in this repository are available under the [MIT License](
 
 ## Compare digital displays on Garmin
 
-Phosphore is free. These two paid Norulab designs are separate from the MIT project. Both support Venu 4 (41 and 45 mm) and Venu X1. [Find designs for your Garmin model](https://norulab.com/en/watch-faces/garmin-collection/#finder) or select a preview to check local prices in Connect IQ.
+Phosphore is free. These three paid Norulab designs are separate from the MIT project. All three support Venu 4 (41 and 45 mm) and Venu X1. [Find designs for your Garmin model](https://norulab.com/en/watch-faces/garmin-collection/#finder) or select a preview to check local prices in Connect IQ.
 
 ### [Cathode](https://norulab.com/garmin-watch-faces/cathode/)
 
@@ -63,6 +63,12 @@ The seconds scale and battery gauge can be hidden independently. In the simulato
 Sillage has a step gauge and three adjustable data fields. Compare the solid digits in the top row with the outlines below them in always-on mode.
 
 <a href="https://norulab.com/garmin-watch-faces/sillage/"><img src="https://norulab.com/garmin-watch-faces/assets/sillage.webp" width="660" alt="Sillage simulator views on Venu 4 (41 and 45 mm) and Venu X1, with active displays above the always-on versions."></a>
+
+### [Fréquence](https://norulab.com/garmin-watch-faces/frequence/)
+
+A dot-matrix clock sits above a graph of available pressure readings from the last 24 hours. The simulator shows Venu X1 on the left and Venu 4 (45 mm) on the right.
+
+<a href="https://norulab.com/garmin-watch-faces/frequence/"><img src="https://norulab.com/garmin-watch-faces/assets/frequence.webp" width="660" alt="Fréquence on Venu X1 and Venu 4, with active displays above the always-on versions."></a>
 
 <a href="https://norulab.com/en/watch-faces/"><img src="https://norulab.com/assets/portfolio/norulab-studio.png" alt="Norulab" width="56" height="56"></a>
 
