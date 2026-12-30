@@ -74,6 +74,12 @@ Price in France and Spain · €2.49 · [Français](https://norulab.com/garmin-w
 
 The seconds scale and battery gauge can be hidden independently. In the simulator, each pair shows the active display on the left and always-on mode on the right.
 
+For a simpler display, turn **Seconds scale** off in Cathode’s settings. It is on by default. **Battery level** is off by default and appears only when the screen is active, even if enabled. In each simulator pair, the active display is on the left and always-on mode on the right.
+
+**FR** · Désactivez **Échelle des secondes** pour alléger le cadran. **Niveau de batterie** est désactivé par défaut et s’affiche uniquement en mode actif.
+
+**ES** · Desactiva **Escala de segundos** para simplificar la esfera. **Nivel de batería** está desactivado por defecto y solo se muestra con la pantalla activa.
+
 <a href="https://norulab.com/garmin-watch-faces/cathode/"><img src="https://norulab.com/garmin-watch-faces/assets/cathode.webp" width="660" alt="Cathode on Venu 4 (45 mm) and Venu X1. The mint digits lose their glow in always-on mode."></a>
 
 ### [Sillage](https://norulab.com/garmin-watch-faces/sillage/)
