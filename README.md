@@ -32,6 +32,8 @@ For a Forerunner 165 (006-B4432-00), use `fr165/PHOSPHOR.prg`. For a Forerunner 
 
 For a Forerunner 55, the three references listed in the ZIP use `fr55/PHOSPHOR.prg`. For a Forerunner 265, use `fr265/PHOSPHOR.prg`. The smaller 265S has its own file, `fr265s/PHOSPHOR.prg`. Check the part number before copying. Browse [free faces for the 55](https://norulab.com/en/watch-faces/garmin-collection/?model=fr55&free=1#finder) or [all compatible faces for the 265](https://norulab.com/en/watch-faces/garmin-collection/?model=fr265#finder).
 
+For Instinct 3 AMOLED, use `instinct3amoled45mm/PHOSPHOR.prg` (006-B4586-00) or `instinct3amoled50mm/PHOSPHOR.prg` (006-B4587-00). The two programs are identical. [Compare eleven other designs for both sizes](https://github.com/Norulab/.github/blob/main/profile/instinct3-amoled.md).
+
 Copy that file to `GARMIN/Apps` or select the extracted file in wfbInstaller. Keep the ZIP on your computer. When opening the entire archive, the installer can overwrite temporary files that share the same name.
 
 For version 1.5.0, we checked the model selector in four languages and compared all 151 programs with the signed production package. [English](https://norulab.com/garmin-watch-faces/phosphore/#usb) · [Français](https://norulab.com/garmin-watch-faces/fr/phosphore/#usb) · [Español](https://norulab.com/garmin-watch-faces/es/phosphore/#usb) · [Català](https://norulab.com/ca/esferes/colleccio-garmin/phosphore/#usb)
