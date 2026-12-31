@@ -34,6 +34,8 @@ For a Forerunner 55, the three references listed in the ZIP use `fr55/PHOSPHOR.p
 
 For Instinct 3 AMOLED, use `instinct3amoled45mm/PHOSPHOR.prg` (006-B4586-00) or `instinct3amoled50mm/PHOSPHOR.prg` (006-B4587-00). The two programs are identical. [Compare all 109 designs for both sizes](https://github.com/Norulab/.github/blob/main/profile/instinct3-amoled.md).
 
+For Venu 3 (006-B4260-00) use `venu3/PHOSPHOR.prg`, and for Venu 3S (006-B4261-00) use `venu3s/PHOSPHOR.prg`. For Venu 4, use `venu441mm/PHOSPHOR.prg` (006-B4644-00) or `venu445mm/PHOSPHOR.prg` (006-B4643-00). For Venu X1 (006-B4603-00) use `venux1/PHOSPHOR.prg`. D2 Air X15 (006-B4944-00) shares the Venu 4 45 mm file.
+
 Copy that file to `GARMIN/Apps` or select the extracted file in wfbInstaller. Keep the ZIP on your computer. When opening the entire archive, the installer can overwrite temporary files that share the same name.
 
 For version 1.5.0, we checked the model selector in four languages and compared all 151 programs with the signed production package. [English](https://norulab.com/garmin-watch-faces/phosphore/#usb) · [Français](https://norulab.com/garmin-watch-faces/fr/phosphore/#usb) · [Español](https://norulab.com/garmin-watch-faces/es/phosphore/#usb) · [Català](https://norulab.com/ca/esferes/colleccio-garmin/phosphore/#usb)
